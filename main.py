@@ -8,7 +8,7 @@ import telegram
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 URL = os.environ["AUTOPLIUS_URL"]
-INTERVAL = int(os.environ.get("POLL_INTERVAL", 60))  # Kas kiek sekundžių tikrina
+INTERVAL = int(os.environ.get("POLL_INTERVAL", 60))
 
 bot = telegram.Bot(token=TOKEN)
 last_seen = ""
